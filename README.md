@@ -37,7 +37,7 @@ and LLM-powered solutions that solve real-world business problems.
 - [AI-Powered HR Assistant](REPOSITORY_URL)
 
 ### Python Development
-- [Patient Management System](REPOSITORY_URL)
+- [Patient Management System](https://github.com/gyarney-cyber/patient-management-django.git)
 - [Python Password Manager](REPOSITORY_URL)
 - [Advanced Calendar Application](REPOSITORY_URL)
 - [Health Tracker](REPOSITORY_URL)
